@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>О бренде | DARK DRUN System</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Lexend', sans-serif; }
+        body { background-color: #050505; color: #fff; line-height: 1.6; }
+        
+        .header-nav { padding: 20px 50px; background: #000; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1a1a1a; }
+        .header-nav a { color: #555; text-decoration: none; font-size: 12px; text-transform: uppercase; letter-spacing: 2px; }
+        .header-nav a:hover { color: #d10000; }
+
+        .about-hero { 
+            height: 60vh; 
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('brand_story.jpg') center/cover;
+            display: flex; justify-content: center; align-items: center; text-align: center;
+        }
+        .about-hero h1 { font-size: 50px; letter-spacing: 15px; text-transform: uppercase; }
+
+        .content-section { max-width: 900px; margin: 80px auto; padding: 0 20px; }
+        .content-section h2 { color: #d10000; font-size: 14px; letter-spacing: 5px; text-transform: uppercase; margin-bottom: 30px; }
+        .content-section p { font-size: 18px; color: #ccc; margin-bottom: 40px; font-weight: 300; }
+
+        .philosophy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 60px; }
+        .philosophy-item { border-left: 1px solid #d10000; padding-left: 20px; }
+        .philosophy-item h4 { font-size: 12px; color: #555; margin-bottom: 10px; text-transform: uppercase; }
+        .philosophy-item p { font-size: 14px; color: #888; }
+
+        footer { text-align: center; padding: 100px 20px; color: #222; font-size: 10px; letter-spacing: 5px; }
+    </style>
+</head>
+<body>
+
+    <header class="header-nav">
+        <a href="index.html">← На главную</a>
+        <div style="font-size: 18px; color: #fff; letter-spacing: 5px;">DARK DRUN</div>
+        <a href="catalog.html">Каталог</a>
+    </header>
+
+    <section class="about-hero">
+        <h1>MANIFЕSTO</h1>
+    </section>
+
+    <main class="content-section">
+        <h2>Наша история</h2>
+        <p>
+            Бренд Dark Drun был основан в 2026 году в Санкт-Петербурге как ответ на визуальный шум мегаполиса. Мы создаем не просто одежду, а «систему выживания» в городской среде. Наши корни уходят в индустриальную эстетику Питера — города, где тени имеют свой характер.
+        </p>
+
+        <h2>Производство</h2>
+        <p>
+            Каждое изделие DD проходит путь от архитектурного чертежа до реализации в нашей мастерской. Мы используем тяжелый хлопок плотностью 480 г/м² и фурнитуру, устойчивую к агрессивной среде северной столицы. 
+        </p>
+
+        <div class="philosophy-grid">
+            <div class="philosophy-item">
+                <h4>01. Монохром</h4>
+                <p>Черный — это не отсутствие цвета. Это концентрация смысла и отказ от лишнего.</p>
+            </div>
+            <div class="philosophy-item">
+                <h4>02. Качество</h4>
+                <p>Мы верим в долговечность. Каждая вещь Dark Drun создана, чтобы служить годами.</p>
+            </div>
+            <div class="philosophy-item">
+                <h4>03. Сообщество</h4>
+                <p>DD Family — это закрытая экосистема людей, разделяющих наши взгляды на стиль и свободу.</p>
+            </div>
+            <div class="philosophy-item">
+                <h4>04. Локальность</h4>
+                <p>Сделано в Санкт-Петербурге. Вдохновлено его геометрией и ритмом.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        DARK DRUN STREETWEAR SYSTEM © 2026 / ALL RIGHTS RESERVED
+    </footer>
+
+</body>
+</html>

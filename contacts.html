@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Drun | Контакты</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #0f0f0f; color: #ffffff; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background-color: #1a1a1a; border-bottom: 1px solid #333; }
+        .logo { font-size: 28px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+        .logo span { color: #d10000; }
+        nav ul { list-style: none; display: flex; }
+        nav ul li { margin-left: 30px; }
+        nav ul li a { color: #ccc; text-decoration: none; text-transform: uppercase; font-size: 14px; }
+        
+        .contact-section { padding: 100px 50px; text-align: center; min-height: 80vh; }
+        .contact-section h1 { font-size: 48px; margin-bottom: 40px; letter-spacing: 3px; }
+        .contact-container { display: flex; justify-content: center; gap: 50px; flex-wrap: wrap; }
+        .contact-item { background: #1a1a1a; padding: 30px; width: 300px; border-radius: 10px; border: 1px solid #333; }
+        .contact-item h3 { color: #d10000; margin-bottom: 15px; text-transform: uppercase; }
+        .contact-item p { font-size: 18px; line-height: 1.8; }
+        
+        .back-link { margin-top: 50px; display: inline-block; color: #777; text-decoration: none; border-bottom: 1px dashed #777; transition: 0.3s; }
+        .back-link:hover { color: #d10000; border-color: #d10000; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Dark <span>Drun</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="contacts.html" style="color: #d10000;">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <h1>СВЯЖИСЬ С НАМИ</h1>
+        <div class="contact-container">
+            <div class="contact-item">
+                <h3>Адрес</h3>
+                <p>г. Санкт-Петербург,<br>наб. реки Мойки, 61</p>
+            </div>
+            <div class="contact-item">
+                <h3>Поддержка</h3>
+                <p>info@darkdrun.ru<br>+7 (812) 555-01-99</p>
+            </div>
+            <div class="contact-item">
+                <h3>Соцсети</h3>
+                <p>VK / Telegram<br>@darkdrun_official</p>
+            </div>
+        </div>
+        <a href="index.html" class="back-link">Вернуться на главную</a>
+    </section>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Drun | SALE</title>
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        /* Вставляем стили для шапки, как в других файлах */
+        header {
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+        .logo img { height: 40px; }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #d10000; }
+
+        .sale-hero {
+            background-color: #d10000;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .sale-hero h1 { margin: 0; font-size: 36px; }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 50px;
+        }
+        .product-card {
+            background-color: #151515;
+            border: 1px solid #333;
+            padding: 20px;
+            text-align: center;
+            transition: border-color 0.3s;
+            position: relative;
+        }
+        .product-card:hover { border-color: #d10000; }
+        .product-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+        
+        /* Бейдж скидки */
+        .sale-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #d10000;
+            color: #fff;
+            padding: 5px 10px;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        .price-container {
+            margin: 15px 0;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+        }
+        .old-price {
+            text-decoration: line-through;
+            color: #888;
+            font-size: 14px;
+        }
+        .new-price {
+            color: #d10000;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        
+        .buy-btn {
+            background-color: #fff;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            width: 100%;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .buy-btn:hover { background-color: #d10000; color: #fff; }
+    </style>
+</head>
+<body>
+
+<div class="sale-hero">
+    <h1>Final Clearance: До -40%</h1>
+    <p>Архивные модели и последние размеры</p>
+</div>
+
+<div class="catalog-grid">
+    <div class="product-card">
+        <div class="sale-badge">-30%</div>
+        <img src="anorak_storm.jpg" alt="Анорак Storm">
+        <h3>Анорак "Storm"</h3>
+        <div class="price-container">
+            <span class="old-price">6 500 ₽</span>
+            <span class="new-price">4 550 ₽</span>
+        </div>
+        <button class="buy-btn">В корзину</button>
+    </div>
+
+    <div class="product-card">
+        <div class="sale-badge">-40%</div>
+        <img src="tshirt_cyber.jpg" alt="Футболка Cyber Punk">
+        <h3>Футболка "Cyber Punk"</h3>
+        <div class="price-container">
+            <span class="old-price">2 500 ₽</span>
+            <span class="new-price">1 500 ₽</span>
+        </div>
+        <button class="buy-btn">В корзину</button>
+    </div>
+</div>
+
+</body>
+</html>
